@@ -1,0 +1,231 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    background-color: #e6e6e6;
+}
+
+ main {
+    padding: 20px;
+}
+/* TARJETASSS */
+.contenedor-tarjetas {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 20px;
+}
+
+.tarjeta {
+    background-color: white;
+    border-radius: 8px;
+    border: 1px solid #d6d4d4;
+    padding: 15px;
+}
+
+.tarjeta-azul {
+    background-color: blue;
+    border-radius: 8px;
+    border: 1px solid lightgrey;
+    padding: 15px;
+}
+
+.textotitulo {
+    font-size: 12px;
+    color:rgb(129, 129, 129);
+    font-weight: bold;
+}
+
+.textonum {
+    font-size: 24px;
+    color: rgb(68, 68, 68);
+    font-weight: bold;
+    margin: 4px 0 0 0;
+}
+.text {
+    font-size: 12px;
+    color:rgb(129, 129, 129);
+    font-weight: bold;
+}
+
+.tarjeta-icon {
+    display: flex;
+    gap: 3px;
+}
+
+.estadistica {
+    width: 13px;
+    height: 13px;
+}
+
+.blanco {
+    color: rgb(235, 235, 235);
+}
+.azul {
+    color: blue;
+}
+.rojo {
+    color: red;
+}
+/* TABLITAS */
+
+.farmaceutica {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+}
+
+.containe {
+    background-color: white;
+    padding: 15px;
+    border-radius: 8px;
+    border: 1px solid lightgrey;
+}
+
+.encabezado {
+    display: flex;
+    justify-content: space-between;
+}
+
+.container-icon {
+    display: flex;
+    gap: 10px;
+}
+
+.icon {
+    width: 25px;
+    height: 25px;
+    padding: 3px;
+    background-color: rgb(212, 226, 231);
+    border-radius: 5px;
+}
+
+.btn-accion {
+    cursor: pointer;
+    border: none;
+    background-color: white;
+    padding: 5px;
+    width: 30px;
+    height: 30px;
+}
+
+.group-botones {
+    display: flex;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid lightgrey;
+}
+.btn-botones {
+    cursor: pointer;
+    border: none;
+    color: rgb(100, 100, 100);
+    padding: 8px;
+    font-weight: bold;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+}
+
+th {
+    background-color: rgb(221, 221, 221);
+    color: #747474;
+    padding: 6px;
+}
+td {
+    padding: 6px;
+}
+
+tbody tr {
+    border: 1px solid #dddddd;
+}
+
+/* FORMULARIO */
+
+dialog {
+    width: 450px;
+    border: none;
+    border-radius: 10px;
+    margin: auto;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+.tema h2 {
+    
+    margin-bottom: 25px;
+}
+
+.formulario {
+    padding: 20px;
+    border: 1px solid lightgrey;
+    background-color: white;
+    
+}
+
+form {
+    display: grid;
+    
+    gap: 10px;
+}
+
+.fechalote {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+}
+
+input {
+    padding: 4px;
+    border-radius: 5px;
+    border: 1px solid rgb(173, 173, 173);
+    outline: none;
+}
+
+input:focus {
+    border: 2px solid rgb(107, 107, 107);
+}
+.containerbuttons {
+    display: flex;
+    gap: 40px;
+    margin-top: 10px;
+    justify-content: center;
+}
+
+.botones {
+    min-width: 120px;
+    padding: 10px;
+    background-color: rgb(0, 81, 255);
+    border-radius: 8px;
+    color: white;
+    border: none;
+    cursor: pointer;
+}
+/* 
+.container {
+    padding: 15px;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(8, 1fr);
+    grid-template-rows: 15vh 25vh 25vh;
+    gap: 2rem;
+}
+
+.card {
+    border: 1px solid lightgrey;
+    border-radius: 8px;
+    box-shadow: 0 0 7px lightgrey;
+}
+
+.span-full { grid-column: 1 / -1; }
+
+.span-2 { grid-column: span 2; }
+
+.span-3 { grid-column: span 3; }
+
+.span-5 { grid-column: span 5; }
+*/
